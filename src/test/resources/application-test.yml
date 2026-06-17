@@ -1,0 +1,18 @@
+spring:
+  kafka:
+    listener:
+      auto-startup: false
+
+app:
+  jwt:
+    secret: test-secret-key-for-jwt-signing-must-be-long-enough-256bits
+    expiration-ms: 3600000
+  redis:
+    wallet-balance-ttl-seconds: 60
+    session-ttl-seconds: 3600
+    rate-limit-max-requests: 1000
+    rate-limit-window-seconds: 60
+
+logging:
+  level:
+    com.digitalwallet: INFO
